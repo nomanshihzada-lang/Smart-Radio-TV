@@ -14,3 +14,4 @@ RACER International | Sports - Sports | https://amg00378-mavtv-amg00378c2-rakute
 Solo Calcio Italia | Sports - Sports | https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 Tennis Channel | Sports - Sports | https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 TYC Sports | Sports - Sports | https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+PTV Sports | Sports - Sports | http://103.16.24.4:8083/4.m3u8

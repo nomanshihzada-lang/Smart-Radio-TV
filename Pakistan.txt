@@ -11,3 +11,4 @@ Lahore News (720p) [Not 24/7] | Pakistan - News | https://vcdn.dunyanews.tv/laho
 ABN Urdu (540p) | Pakistan - Religious | https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 Madani Channel English (720p) | Pakistan - Religious | https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 Zindagi TV (576p) [Not 24/7] | Pakistan - Undefined | https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
+PTV Sports | Pakistan - Sports | http://103.16.24.4:8083/4.m3u8
