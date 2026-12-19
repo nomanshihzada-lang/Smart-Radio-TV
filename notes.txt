@@ -1,11 +1,18 @@
 Smart Radio TV
 Developed by All Technology Update
-Version: 1.1
+Version: 1.2
 Date: 19 Dec 2026
+
+What's new in version 1.2:
+- A-Plus TV stays in the Pakistan list: it is playing on the test phone.
+- Bol Entertainment, ARY Digital, AVT Khyber, KTN, See TV, Waseb TV and PTV Home removed from the Pakistan list: they failed on the test phone and no working alternative stream was found.
+- Pakistan list now has 36 channels. Refresh Channels to get the new list.
+- Playback now retries automatically, up to 3 attempts, and speaks the MediaPlayer error code if a channel still cannot play.
+- Import-file loader fix: pure-Lua ChaCha locking only, corrupt stored copies from the old loader are deleted, and an update is verified by an in-memory lock and unlock check before it is saved.
 
 What's new in version 1.1:
 - 34 more Pakistan channels added after play-testing (Hum TV, Samaa TV, Such TV, M Sports, PTV Home and more).
-- Pakistan list now has 43 channels. Refresh Channels to get them.
+- Pakistan list had 43 channels in that version.
 
 What's new in version 1.0:
 - Smart Radio TV tool for Jieshuo (Commentary Screen Reader).
@@ -17,10 +24,10 @@ What's new in version 1.0:
 - About screen with version and developer information.
 - PTV Sports added to Pakistan and Sports lists (play-tested 19 Dec 2026).
 
-Pakistan channels: 43
+Pakistan channels: 36
 India channels: 107
 Sports channels: 13
-Total channels: 163
+Total channels: 156
 
 Only free-to-air verified working streams included. Paid channels excluded.
 A channel can stop, move or become geo blocked by its owner at any time.

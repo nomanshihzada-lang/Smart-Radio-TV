@@ -1,4 +1,4 @@
--- Smart Radio TV v1.1 for Jieshuo (Commentary Screen Reader)
+-- Smart Radio TV v1.2 for Jieshuo (Commentary Screen Reader)
 -- Developed by All Technology Update
 --
 -- Pakistan, India and Sports live TV channels in one accessible tool.
@@ -35,7 +35,7 @@ import "java.io.BufferedReader"
 import "java.io.InputStreamReader"
 pcall(function() import "com.androlua.Http" end)
 
-local VERSION = "1.1"
+local VERSION = "1.2"
 local BASE = "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio-TV/main/"
 local SECTIONS = {
   { key = "Pakistan", file = "Pakistan.txt" },
@@ -49,7 +49,15 @@ local FALLBACK = {}
 FALLBACK["Pakistan"] = [==[
 # Smart Radio TV - Pakistan Channels
 # Developed by All Technology Update
-# Free-to-air verified working channels only. Play-tested 19 Dec 2026.
+# Server manifest+segment tested 19 Dec 2026. Phone playback not guaranteed:
+# mjunoon.tv:8087 streams bind their session to the client IP (segments return
+# 403 if the phone network changes IP between connections), so they may fail
+# on mobile data even though they play server-side.
+# Phone test 19 Dec 2026: A-Plus TV IS playing on Ali's phone, so it stays
+# active below. Bol Entertainment, ARY Digital, AVT Khyber, KTN, See TV,
+# Waseb TV and PTV Home failed on his phone and are commented out below; no
+# working alternative stream was found for them. Uncomment only after a
+# phone test passes.
 # Format: Channel Name | Category | Stream URL
 
 ARY QTV | Pakistan - Backup | https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
@@ -65,13 +73,13 @@ HUM Sitaray | Pakistan - Entertainment | https://drk6xq0vhn.gpcdn.net/hls/hum_si
 Hum TV | Pakistan - Entertainment | https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 Masala TV | Pakistan - Cooking | https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 A-Plus TV | Pakistan - Entertainment | https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
-Bol Entertainment HD (720p) | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
-ARY Digital | Pakistan - Entertainment | https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
-AVT Khyber | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8
-KTN TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
-See TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
-Waseb TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/playlist.m3u8
-PTV Home | Pakistan - Entertainment | http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: Bol Entertainment HD (720p) | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: ARY Digital | Pakistan - Entertainment | https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: AVT Khyber | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: KTN TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: See TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: Waseb TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/playlist.m3u8
+# PHONE-TEST-FAILED 19 Dec 2026, no playable alternative found: PTV Home | Pakistan - Entertainment | http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
 Jeremiah TV (720p) | Pakistan - General | https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 JooMusic (720p) | Pakistan - Music | https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 Jalwa TV | Pakistan - Music | https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
@@ -494,19 +502,72 @@ local function stopPlayer(announce)
     if announce then speak("Stopped " .. name) end
     return true
   end
-  playingChannel = nil
+  if playingChannel then
+    local name = playingChannel.name
+    playingChannel = nil
+    if announce then speak("Stopped " .. name) end
+    return true
+  end
   if announce then speak("Nothing is playing") end
   return false
 end
 
 -- Play the HLS stream sound inside the tool with MediaPlayer.
-local function playChannel(ch, setStatus)
+-- Auto-retry: up to 3 attempts in total. If it still fails, the
+-- MediaPlayer error code and extra code are spoken so the failure
+-- can be reported exactly. Stop cancels a pending retry.
+local function playChannel(ch, setStatus, attempt)
+  attempt = attempt or 1
   stopPlayer(false)
   playGeneration = playGeneration + 1
   local myGen = playGeneration
   playingChannel = ch
-  if setStatus then setStatus("Connecting to " .. ch.name .. ". Please wait") end
-  speak("Connecting to " .. ch.name .. ". Please wait")
+  if attempt > 1 then
+    if setStatus then
+      setStatus("Retrying " .. ch.name .. ". Attempt " .. attempt
+        .. " of 3. Please wait")
+    end
+    speak("Retrying " .. ch.name .. ". Attempt " .. attempt .. " of 3")
+  else
+    if setStatus then
+      setStatus("Connecting to " .. ch.name .. ". Please wait")
+    end
+    speak("Connecting to " .. ch.name .. ". Please wait")
+  end
+  local function errorText(what, extra)
+    local hint = ""
+    if extra == -1004 then hint = " Network input output error."
+    elseif extra == -1007 then hint = " Stream format not recognised."
+    elseif extra == -1010 then hint = " Stream type not supported."
+    elseif extra == -110 then hint = " Connection timed out."
+    elseif what == 100 then hint = " Server connection lost." end
+    return "Error code " .. tostring(what)
+      .. ", extra code " .. tostring(extra) .. "." .. hint
+  end
+  local function failOrRetry(what, extra)
+    if myGen ~= playGeneration then return end
+    player = nil
+    if attempt < 3 then
+      local msg = ch.name .. " could not play. "
+        .. errorText(what, extra)
+        .. " Retrying automatically."
+      if setStatus then setStatus(msg) end
+      speak(msg)
+      Handler(Looper.getMainLooper()).postDelayed(Runnable{
+        run = function()
+          if myGen ~= playGeneration then return end
+          playChannel(ch, setStatus, attempt + 1)
+        end }, 1500)
+    else
+      playingChannel = nil
+      local msg = ch.name .. " could not play after 3 attempts. "
+        .. errorText(what, extra)
+        .. " It may be offline, geo blocked, or changed by its "
+        .. "owner. Try Play Again, Watch Video, or another channel"
+      if setStatus then setStatus(msg) end
+      speak(msg)
+    end
+  end
   local ok, err = pcall(function()
     player = MediaPlayer()
     pcall(function()
@@ -535,25 +596,19 @@ local function playChannel(ch, setStatus)
           if setStatus then setStatus("Now playing " .. ch.name) end
           speak(ch.name .. " playing")
         else
+          pcall(function() p.release() end)
           if setStatus then
-            setStatus(ch.name .. " could not play")
+            setStatus(ch.name .. " could not start. "
+              .. tostring(startErr))
           end
-          speak(ch.name .. " could not play. " .. tostring(startErr))
+          failOrRetry(1, 0)
         end
       end })
     player.setOnErrorListener(
       MediaPlayer.OnErrorListener{ onError = function(p, what, extra)
         if myGen ~= playGeneration then return true end
-        player = nil
-        playingChannel = nil
         pcall(function() p.release() end)
-        if setStatus then
-          setStatus(ch.name .. " could not play. It may be offline, "
-            .. "geo blocked, or changed by its owner. Try Play Again, "
-            .. "Watch Video, or another channel")
-        end
-        speak(ch.name .. " could not play. It may be offline or "
-          .. "changed. Try Play Again or another channel")
+        failOrRetry(what, extra)
         return true
       end })
     player.setOnInfoListener(
@@ -582,11 +637,23 @@ local function playChannel(ch, setStatus)
   end)
   if not ok then
     player = nil
-    playingChannel = nil
-    if setStatus then setStatus(ch.name .. " could not start") end
-    errorDialog("Play Error - " .. ch.name,
-      "Could not start this channel.\n\n" .. tostring(err)
-      .. "\n\nURL: " .. ch.url)
+    if attempt < 3 then
+      if setStatus then
+        setStatus(ch.name .. " could not start. Retrying")
+      end
+      speak(ch.name .. " could not start. Retrying automatically")
+      Handler(Looper.getMainLooper()).postDelayed(Runnable{
+        run = function()
+          if myGen ~= playGeneration then return end
+          playChannel(ch, setStatus, attempt + 1)
+        end }, 1500)
+    else
+      playingChannel = nil
+      if setStatus then setStatus(ch.name .. " could not start") end
+      errorDialog("Play Error - " .. ch.name,
+        "Could not start this channel after 3 attempts.\n\n"
+        .. tostring(err) .. "\n\nURL: " .. ch.url)
+    end
   end
 end
 
