@@ -1,0 +1,16 @@
+# Smart Radio TV - Sports Channels
+# Developed by All Technology Update
+# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Format: Channel Name | Category | Stream URL
+
+Bahrain Sports 1 | Sports - Sports | https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+Bahrain Sports 2 | Sports - Sports | https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+FloHockey | Sports - Sports | https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+HOOP TV | Sports - Sports | https://amg00585-amg00585c9-sportstribal-emea-5518.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-hooptv-sportstribalemea/playlist.m3u8
+InTrouble | Sports - Sports | https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+MTRSPT1 | Sports - Sports | https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+Pac-12 Insider | Sports - Sports | https://pac12-firetv.amagi.tv/playlist.m3u8
+RACER International | Sports - Sports | https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+Solo Calcio Italia | Sports - Sports | https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+Tennis Channel | Sports - Sports | https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+TYC Sports | Sports - Sports | https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8

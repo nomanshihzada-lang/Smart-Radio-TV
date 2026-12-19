@@ -1,0 +1,13 @@
+# Smart Radio TV - Pakistan Channels
+# Developed by All Technology Update
+# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Format: Channel Name | Category | Stream URL
+
+ARY QTV | Pakistan - Backup | https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
+Falak TV | Pakistan - Entertainment | https://falak.rst.ae/index.m3u8
+92 News HD (720p) | Pakistan - News | http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+Dunya News (720p) [Not 24/7] | Pakistan - News | https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+Lahore News (720p) [Not 24/7] | Pakistan - News | https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+ABN Urdu (540p) | Pakistan - Religious | https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
+Madani Channel English (720p) | Pakistan - Religious | https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
+Zindagi TV (576p) [Not 24/7] | Pakistan - Undefined | https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8

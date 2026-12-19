@@ -1,0 +1,10 @@
+Smart Radio TV
+Developed by All Technology Update
+Version: 1.0
+Date: 19 Dec 2026
+
+Pakistan channels: 8
+India channels: 107
+Sports channels: 11
+
+Only official / free-to-air verified working streams included.

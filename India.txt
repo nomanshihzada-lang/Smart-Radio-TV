@@ -1,0 +1,112 @@
+# Smart Radio TV - India Channels
+# Developed by All Technology Update
+# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Format: Channel Name | Category | Stream URL
+
+Animax Asia India (1080p) [Geo-blocked] | India - Animation | https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+9X Jalwa | India - Backup | https://fta.ektv.in/live/161/master.m3u8
+E24 | India - Backup | https://fta.ektv.in/live/159/master.m3u8
+Insync | India - Backup | https://fta.ektv.in/live/160/master.m3u8
+Shubh Cinema TV | India - Backup | https://fta.ektv.in/live/49/49_0.m3u8
+History TV18 HD (1080p) [Geo-blocked] | India - Documentary | https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
+India TV Aap Ki Adalat (1080p) | India - Documentary | https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
+Safari TV (576p) | India - Documentary | https://fta.ektv.in/live/410/master.m3u8
+Asianet Middle East (576p) | India - Entertainment | https://fta.ektv.in/live/697/master.m3u8
+Cine Jomjomat (1080p) | India - Entertainment | https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
+DD Malayalam (576p) | India - Entertainment | https://fta.ektv.in/live/680/master.m3u8
+DD National HD (1080p) | India - Entertainment | https://fta.ektv.in/live/15/master.m3u8
+E 24 (720p) | India - Entertainment | https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
+Enterr 10 Bangla (720p) | India - Entertainment | https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
+Epic Bharat (576p) | India - Entertainment | https://fta.ektv.in/live/471/master.m3u8
+Fakt Marathi (576p) | India - Entertainment | https://fta.ektv.in/live/188/master.m3u8
+Jaihind TV (576p) | India - Entertainment | https://fta.ektv.in/live/700/master.m3u8
+Khushboo Bangla (576p) | India - Entertainment | https://fta.ektv.in/live/375/master.m3u8
+Mango Mobile TV (1080p) | India - Entertainment | https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
+Manoranjan TV | India - Entertainment | https://fta.ektv.in/live/23/master.m3u8
+Mazhavil Manorama HD (1080p) | India - Entertainment | https://fta.ektv.in/live/245/master.m3u8
+Swastik Stories (1080p) | India - Entertainment | https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
+Vasanth TV (576p) | India - Entertainment | https://fta.ektv.in/live/228/master.m3u8
+Vendhar TV (576p) | India - Entertainment | https://fta.ektv.in/live/223/master.m3u8
+DD Goa (576p) | India - General | https://fta.ektv.in/live/367/master.m3u8
+DD Haryana (576p) | India - General | https://fta.ektv.in/live/580/master.m3u8
+DD India (1080p) | India - General | https://fta.ektv.in/live/119/119_0.m3u8
+DD Madhya Pradesh (576p) | India - General | https://fta.ektv.in/live/578/master.m3u8
+DD Odia (576p) | India - General | https://fta.ektv.in/live/384/master.m3u8
+DD Sahyadri (576p) | India - General | https://fta.ektv.in/live/187/master.m3u8
+DD Tamil (576p) | India - General | https://fta.ektv.in/live/679/master.m3u8
+DD Uttarakhand (576p) | India - General | https://fta.ektv.in/live/576/master.m3u8
+DD Yadagiri (576p) | India - General | https://fta.ektv.in/live/678/master.m3u8
+News 11 (576p) | India - General | https://fta.ektv.in/live/307/master.m3u8
+Dhoom Music | India - Indian Bangla | https://fta.ektv.in/live/378/master.m3u8
+Unique TV (576p) | India - Kids | https://fta.ektv.in/live/688/master.m3u8
+Sansad TV 2 (1080p) | India - Legislative | https://fta.ektv.in/live/298/master.m3u8
+All Time Movies (576p) | India - Movies | https://fta.ektv.in/live/54/54_0.m3u8
+B4U Movies (576p) | India - Movies | https://fta.ektv.in/live/43/43_0.m3u8
+Bhojpuri Cinema (1080p) | India - Movies | https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
+Epic Bhojpuri (576p) | India - Movies | https://fta.ektv.in/live/467/master.m3u8
+Goldmines Action (576p) | India - Movies | https://fta.ektv.in/live/584/master.m3u8
+KCM India (1080p) [Geo-blocked] | India - Movies | https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+Maha Movie (576p) | India - Movies | https://fta.ektv.in/live/48/48_0.m3u8
+Manoranjan Movies (576p) | India - Movies | https://fta.ektv.in/live/47/47_0.m3u8
+MH One Movies (576p) | India - Movies | https://fta.ektv.in/live/639/master.m3u8
+Public Movies (576p) | India - Movies | https://fta.ektv.in/live/239/master.m3u8
+Studio One + (576p) | India - Movies | https://fta.ektv.in/live/213/master.m3u8
+9X Jhakaas (1080p) | India - Music | https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+Epic Music (576p) | India - Music | https://fta.ektv.in/live/469/master.m3u8
+ETV Beats (1080p) | India - Music | https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
+Music India (576p) | India - Music | https://fta.ektv.in/live/158/master.m3u8
+Public Music (576p) | India - Music | https://fta.ektv.in/live/240/master.m3u8
+Saga Music Haryanvi | India - Music | https://amg01412-xiaomiasia-sagamusicharyanvi-xiaomi-0v34j.amagi.tv/playlist/amg01412-xiaomiasia-sagamusicharyanvi-xiaomi/playlist.m3u8
+Sangeet Marathi (576p) | India - Music | https://fta.ektv.in/live/712/master.m3u8
+YRF Music | India - Music | https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+ABP Sanjha (576p) | India - News | https://fta.ektv.in/live/641/master.m3u8
+Asianet News (1080p) | India - News | https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
+DNN (576p) | India - News | https://fta.ektv.in/live/592/master.m3u8
+First India News (576p) | India - News | https://fta.ektv.in/live/596/master.m3u8
+Gulistan News (576p) | India - News | https://fta.ektv.in/live/427/master.m3u8
+Hornbill TV (576p) | India - News | https://fta.ektv.in/live/710/master.m3u8
+Ind 24 (576p) | India - News | https://fta.ektv.in/live/98/98_0.m3u8
+India News (576p) | India - News | https://fta.ektv.in/live/297/master.m3u8
+India News Haryana (576p) | India - News | https://fta.ektv.in/live/590/master.m3u8
+India News Punjab/Himachal (576p) | India - News | https://fta.ektv.in/live/642/master.m3u8
+India News Uttar Pradesh (576p) | India - News | https://fta.ektv.in/live/304/master.m3u8
+INH 24x7 (576p) | India - News | https://fta.ektv.in/live/99/99_0.m3u8
+Janta TV (576p) | India - News | https://fta.ektv.in/live/106/106_0.m3u8
+K News India (576p) | India - News | https://fta.ektv.in/live/100/100_0.m3u8
+Khabrain Abhi Tak (576p) | India - News | https://fta.ektv.in/live/308/master.m3u8
+Madhimugam TV (576p) | India - News | https://fta.ektv.in/live/711/master.m3u8
+Malai Murasu TV (1080p) | India - News | https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8
+Mh 1 News (576p) | India - News | https://fta.ektv.in/live/643/master.m3u8
+NE News (576p) | India - News | https://fta.ektv.in/live/681/master.m3u8
+News 1 India (576p) | India - News | https://fta.ektv.in/live/102/102_0.m3u8
+News 24 MP & Chhattisgarh (576p) | India - News | https://fta.ektv.in/live/303/master.m3u8
+News Daily 24 (576p) | India - News | https://fta.ektv.in/live/316/master.m3u8
+News9Live (1080p) | India - News | https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
+PTC News (576p) | India - News | https://fta.ektv.in/live/182/master.m3u8
+Republic TV (1080p) | India - News | https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+Samachar Plus 24x7 (576p) | India - News | https://fta.ektv.in/live/589/master.m3u8
+Swadesh News (576p) | India - News | https://fta.ektv.in/live/588/master.m3u8
+TV9 Bangla (1080p) | India - News | https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
+TV9 Bharatvarsh (1080p) | India - News | https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
+TV9 Gujarati (1080p) | India - News | https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
+TV9 Kannada (1080p) | India - News | https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
+TV9 Marathi (1080p) | India - News | https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
+TV9 Telugu (1080p) | India - News | https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
+Aastha Telugu (576p) | India - Religious | https://fta.ektv.in/live/702/master.m3u8
+ABN TV India (540p) | India - Religious | https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
+Awakening TV (576p) | India - Religious | https://fta.ektv.in/live/633/master.m3u8
+CVR OM Spiritual (576p) | India - Religious | https://fta.ektv.in/live/705/master.m3u8
+Goodness TV (576p) | India - Religious | https://fta.ektv.in/live/704/master.m3u8
+iPlus TV | India - Religious | https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8
+Mercy TV (India) (1080p) | India - Religious | https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
+MH One Shraddha (576p) | India - Religious | https://fta.ektv.in/live/344/master.m3u8
+Nireekshana TV (576p) | India - Religious | https://fta.ektv.in/live/706/master.m3u8
+Paras Gold (576p) | India - Religious | https://fta.ektv.in/live/167/master.m3u8
+Peace of Mind TV (576p) | India - Religious | https://fta.ektv.in/live/170/master.m3u8
+Travelxp HD (1080p) [Geo-blocked] | India - Travel | https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
+Prarthana Bhawan TV (576p) | India - Undefined | https://fta.ektv.in/live/623/master.m3u8
+Raftaar Media (576p) | India - Undefined | https://fta.ektv.in/live/306/master.m3u8
+Rengoni (576p) | India - Undefined | https://fta.ektv.in/live/709/master.m3u8
+Saam TV (576p) | India - Undefined | https://fta.ektv.in/live/650/master.m3u8
+Sarv Dharm Sangam (576p) | India - Undefined | https://fta.ektv.in/live/630/master.m3u8
+TV 100 (India) (576p) | India - Undefined | https://fta.ektv.in/live/310/master.m3u8
