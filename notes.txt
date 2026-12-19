@@ -3,8 +3,20 @@ Developed by All Technology Update
 Version: 1.0
 Date: 19 Dec 2026
 
+What's new in version 1.0:
+- Smart Radio TV tool for Jieshuo (Commentary Screen Reader).
+- Pakistan, India and Sports categories, then category groups, then channels.
+- Tap a channel to play its live stream sound inside the tool.
+- Stop, Play Again, Watch Video and Back on the player screen.
+- Search Channels finds a channel by name in all lists.
+- Refresh Channels downloads the newest Pakistan.txt, India.txt and Sports.txt lists and saves them for offline opening.
+- About screen with version and developer information.
+
 Pakistan channels: 8
 India channels: 107
 Sports channels: 11
+Total channels: 126
 
 Only official / free-to-air verified working streams included.
+A channel can stop, move or become geo blocked by its owner at any time.
+Internet is needed to play a channel.
