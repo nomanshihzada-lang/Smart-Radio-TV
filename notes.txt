@@ -1,7 +1,11 @@
 Smart Radio TV
 Developed by All Technology Update
-Version: 1.0
+Version: 1.1
 Date: 19 Dec 2026
+
+What's new in version 1.1:
+- 34 more Pakistan channels added after play-testing (Hum TV, Samaa TV, Such TV, M Sports, PTV Home and more).
+- Pakistan list now has 43 channels. Refresh Channels to get them.
 
 What's new in version 1.0:
 - Smart Radio TV tool for Jieshuo (Commentary Screen Reader).
@@ -13,11 +17,11 @@ What's new in version 1.0:
 - About screen with version and developer information.
 - PTV Sports added to Pakistan and Sports lists (play-tested 19 Dec 2026).
 
-Pakistan channels: 9
+Pakistan channels: 43
 India channels: 107
-Sports channels: 12
-Total channels: 128
+Sports channels: 13
+Total channels: 163
 
-Only official / free-to-air verified working streams included.
+Only free-to-air verified working streams included. Paid channels excluded.
 A channel can stop, move or become geo blocked by its owner at any time.
 Internet is needed to play a channel.

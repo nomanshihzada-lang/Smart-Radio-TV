@@ -1,4 +1,4 @@
--- Smart Radio TV v1.0 for Jieshuo (Commentary Screen Reader)
+-- Smart Radio TV v1.1 for Jieshuo (Commentary Screen Reader)
 -- Developed by All Technology Update
 --
 -- Pakistan, India and Sports live TV channels in one accessible tool.
@@ -8,7 +8,7 @@
 -- The lists below are a built-in copy so the tool also opens offline
 -- and on first run. Refresh Channels downloads the newest lists and
 -- saves them in Download/SmartRadioTVData for offline use.
--- Only official / free-to-air verified working streams are included.
+-- Only free-to-air verified working streams are included.
 -- A channel can stop or change by its owner at any time.
 --
 -- How to use: open the tool, choose Pakistan, India or Sports, choose
@@ -35,7 +35,7 @@ import "java.io.BufferedReader"
 import "java.io.InputStreamReader"
 pcall(function() import "com.androlua.Http" end)
 
-local VERSION = "1.0"
+local VERSION = "1.1"
 local BASE = "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio-TV/main/"
 local SECTIONS = {
   { key = "Pakistan", file = "Pakistan.txt" },
@@ -49,7 +49,7 @@ local FALLBACK = {}
 FALLBACK["Pakistan"] = [==[
 # Smart Radio TV - Pakistan Channels
 # Developed by All Technology Update
-# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Free-to-air verified working channels only. Play-tested 19 Dec 2026.
 # Format: Channel Name | Category | Stream URL
 
 ARY QTV | Pakistan - Backup | https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
@@ -60,6 +60,41 @@ Lahore News (720p) [Not 24/7] | Pakistan - News | https://vcdn.dunyanews.tv/laho
 ABN Urdu (540p) | Pakistan - Religious | https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 Madani Channel English (720p) | Pakistan - Religious | https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 Zindagi TV (576p) [Not 24/7] | Pakistan - Undefined | https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
+PTV Sports | Pakistan - Sports | http://103.16.24.4:8083/4.m3u8
+HUM Sitaray | Pakistan - Entertainment | https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+Hum TV | Pakistan - Entertainment | https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
+Masala TV | Pakistan - Cooking | https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
+A-Plus TV | Pakistan - Entertainment | https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
+Bol Entertainment HD (720p) | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
+ARY Digital | Pakistan - Entertainment | https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+AVT Khyber | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8
+KTN TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
+See TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
+Waseb TV | Pakistan - Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/playlist.m3u8
+PTV Home | Pakistan - Entertainment | http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+Jeremiah TV (720p) | Pakistan - General | https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
+JooMusic (720p) | Pakistan - Music | https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+Jalwa TV | Pakistan - Music | https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
+8XM | Pakistan - Music | https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
+Tag TV | Pakistan - Music | http://cdn11.live247stream.com/tag/tv/playlist.m3u8
+24 News HD | Pakistan - News | https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
+365 News | Pakistan - News | https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+ABN News (360p) | Pakistan - News | https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
+Capital TV | Pakistan - News | https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
+M News (1080p) | Pakistan - News | https://cdn.rabta.stream/M-News/index.m3u8
+Neo News (720p) | Pakistan - News | https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
+Such TV (1080p) | Pakistan - News | https://video.primexsports.com/suchnews/live/playlist.m3u8
+Samaa TV (720p) | Pakistan - News | https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
+Fazal TV (1080p) | Pakistan - Religious | http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
+Grace Network (720p) | Pakistan - Religious | https://livecdn.live247stream.com/grace/tv/playlist.m3u8
+Isaac TV (720p) | Pakistan - Religious | https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
+Joshua TV (720p) | Pakistan - Religious | https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
+King TV (720p) [Not 24/7] | Pakistan - Religious | https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
+Paigham Television (576p) | Pakistan - Religious | https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
+PMI TV (720p) [Not 24/7] | Pakistan - Religious | https://cdn.live247stream.com/pmi/tv/playlist.m3u8
+Praise TV (720p) | Pakistan - Religious | https://livecdn.live247stream.com/praise/tv/playlist.m3u8
+M Sports (1080p) | Pakistan - Sports | https://cdn.rabta.stream/M-Sports/index.m3u8
+Discover Pakistan (1080p) | Pakistan - Travel | https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 ]==]
 FALLBACK["India"] = [==[
 # Smart Radio TV - India Channels
@@ -178,7 +213,7 @@ TV 100 (India) (576p) | India - Undefined | https://fta.ektv.in/live/310/master.
 FALLBACK["Sports"] = [==[
 # Smart Radio TV - Sports Channels
 # Developed by All Technology Update
-# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Free-to-air verified working channels only. Play-tested 19 Dec 2026.
 # Format: Channel Name | Category | Stream URL
 
 Bahrain Sports 1 | Sports - Sports | https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
@@ -192,6 +227,8 @@ RACER International | Sports - Sports | https://amg00378-mavtv-amg00378c2-rakute
 Solo Calcio Italia | Sports - Sports | https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 Tennis Channel | Sports - Sports | https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 TYC Sports | Sports - Sports | https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+PTV Sports | Sports - Sports | http://103.16.24.4:8083/4.m3u8
+M Sports (1080p) | Sports - Sports | https://cdn.rabta.stream/M-Sports/index.m3u8
 ]==]
 
 local ctx = this or activity or service

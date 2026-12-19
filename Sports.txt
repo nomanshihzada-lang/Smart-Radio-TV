@@ -1,6 +1,6 @@
 # Smart Radio TV - Sports Channels
 # Developed by All Technology Update
-# Official / free-to-air verified working channels only. Checked 19 Dec 2026.
+# Free-to-air verified working channels only. Play-tested 19 Dec 2026.
 # Format: Channel Name | Category | Stream URL
 
 Bahrain Sports 1 | Sports - Sports | https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
@@ -15,3 +15,4 @@ Solo Calcio Italia | Sports - Sports | https://italiansport-solocalcio-samsung.a
 Tennis Channel | Sports - Sports | https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 TYC Sports | Sports - Sports | https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 PTV Sports | Sports - Sports | http://103.16.24.4:8083/4.m3u8
+M Sports (1080p) | Sports - Sports | https://cdn.rabta.stream/M-Sports/index.m3u8
